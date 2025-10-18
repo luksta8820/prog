@@ -1,0 +1,14 @@
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\bin\Debug\net9.0\Pierwszy.exe
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\bin\Debug\net9.0\Pierwszy.deps.json
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\bin\Debug\net9.0\Pierwszy.runtimeconfig.json
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\bin\Debug\net9.0\Pierwszy.dll
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\bin\Debug\net9.0\Pierwszy.pdb
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.AssemblyInfoInputs.cache
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.AssemblyInfo.cs
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.csproj.CoreCompileInputs.cache
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.dll
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\refint\Pierwszy.dll
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.pdb
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\Pierwszy.genruntimeconfig.cache
+C:\Users\lstankowski\Desktop\Szkoła\prog\Pierwszy\obj\Debug\net9.0\ref\Pierwszy.dll
